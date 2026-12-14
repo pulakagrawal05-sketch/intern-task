@@ -1,0 +1,12 @@
+{
+    "male": {
+        "passengers": 577,
+        "survivors": 109,
+        "survival_rate": 18.89
+    },
+    "female": {
+        "passengers": 314,
+        "survivors": 233,
+        "survival_rate": 74.2
+    }
+}
